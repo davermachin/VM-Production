@@ -140,14 +140,15 @@ async function getLatestVideoFromChannel(channelId) {
     console.log("Latest video info ",channel_info);
 
     document.getElementById("latest_video").innerHTML = `
-    <div class="featured-label">RECOMMENDED VIDEO</div>
-    <h2>${channel_info.title}</h2>
+    <div class="featured-label">Recommended Video</div>
+    
     <div class="yt-thumbnail" >
         <a href="${channel_info.url}" >
           <img src="${channel_info.thumbnail.maxres?.url}">
         </a>
       </div>
 
+      <h2>${channel_info.title}</h2>
     `
 
   } catch (error) {
@@ -391,10 +392,29 @@ console.log(htmlOutput);
         </a>
     </div>
 </div>
-        
 
 
-      <div id="latest_video">...</div>    
+<div style="    display: flex; width: 100%; gap: 50px; align-items: flex-start;">
+    <div style="flex: 2; min-width: 0;">
+           <div id="latest_video">...</div>          
+    </div>
+
+    <div style="flex: 1; min-width: 0;">
+      <div class="featured-label"><p>Go to my youtube channel to like and subscribe!</p></div>
+
+        <div id="link_to_youtube" style="text-align:center; margin-top: 0px; margin-bottom: 20px;">
+          <a href="https://www.youtube.com/channel/UCVt3zC1DNDOUihq4P-QPwkQ" target="_blank">
+            <img src="./youtube_social_squircle_red.png" alt="YouTube Channel">
+          </a>
+        </div>
+
+    </div>
+</div>
+
+
+
+
+   
       <div>
         <p><br><br><br><br><div class="featured-label">PREVIOUS VIDEOS</div></p>
       </div>
