@@ -109,7 +109,7 @@ hr {
 
 .yt-thumbnail {
   position: relative;
-  width: 50vw;
+  width: 40vw;
   max-width: 400px; /* optional cap */
   border-radius: 16px;
   overflow: hidden;
